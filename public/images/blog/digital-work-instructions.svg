@@ -1,0 +1,382 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <!-- Background gradient: slate-900 to violet-950 -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1040"/>
+    </linearGradient>
+
+    <!-- Tablet body gradient -->
+    <linearGradient id="tabletGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <!-- Tablet screen gradient -->
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#101929"/>
+    </linearGradient>
+
+    <!-- Tablet header gradient -->
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#3730a3"/>
+    </linearGradient>
+
+    <!-- Progress bar gradient -->
+    <linearGradient id="progressGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+
+    <!-- Arrow gradient -->
+    <linearGradient id="arrowGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <!-- Paper card gradient -->
+    <linearGradient id="paperGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#162032"/>
+    </linearGradient>
+
+    <!-- Glow filter for tablet -->
+    <filter id="tabletGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <!-- Subtle glow for violet accent -->
+    <filter id="violetGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <!-- Soft shadow for paper card -->
+    <filter id="softShadow" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="2" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+
+    <!-- Glow halo behind tablet -->
+    <radialGradient id="tabletHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- ===================== BACKGROUND ===================== -->
+  <rect width="800" height="450" fill="url(#bgGrad)"/>
+
+  <!-- Dot-grid background pattern -->
+  <g opacity="0.18" fill="#8b5cf6">
+    <!-- Row 1 -->
+    <circle cx="40"  cy="40"  r="1.2"/><circle cx="80"  cy="40"  r="1.2"/><circle cx="120" cy="40"  r="1.2"/><circle cx="160" cy="40"  r="1.2"/>
+    <circle cx="200" cy="40"  r="1.2"/><circle cx="240" cy="40"  r="1.2"/><circle cx="280" cy="40"  r="1.2"/><circle cx="320" cy="40"  r="1.2"/>
+    <circle cx="360" cy="40"  r="1.2"/><circle cx="400" cy="40"  r="1.2"/><circle cx="440" cy="40"  r="1.2"/><circle cx="480" cy="40"  r="1.2"/>
+    <circle cx="520" cy="40"  r="1.2"/><circle cx="560" cy="40"  r="1.2"/><circle cx="600" cy="40"  r="1.2"/><circle cx="640" cy="40"  r="1.2"/>
+    <circle cx="680" cy="40"  r="1.2"/><circle cx="720" cy="40"  r="1.2"/><circle cx="760" cy="40"  r="1.2"/>
+    <!-- Row 2 -->
+    <circle cx="40"  cy="80"  r="1.2"/><circle cx="80"  cy="80"  r="1.2"/><circle cx="120" cy="80"  r="1.2"/><circle cx="160" cy="80"  r="1.2"/>
+    <circle cx="200" cy="80"  r="1.2"/><circle cx="240" cy="80"  r="1.2"/><circle cx="280" cy="80"  r="1.2"/><circle cx="320" cy="80"  r="1.2"/>
+    <circle cx="360" cy="80"  r="1.2"/><circle cx="400" cy="80"  r="1.2"/><circle cx="440" cy="80"  r="1.2"/><circle cx="480" cy="80"  r="1.2"/>
+    <circle cx="520" cy="80"  r="1.2"/><circle cx="560" cy="80"  r="1.2"/><circle cx="600" cy="80"  r="1.2"/><circle cx="640" cy="80"  r="1.2"/>
+    <circle cx="680" cy="80"  r="1.2"/><circle cx="720" cy="80"  r="1.2"/><circle cx="760" cy="80"  r="1.2"/>
+    <!-- Row 3 -->
+    <circle cx="40"  cy="120" r="1.2"/><circle cx="80"  cy="120" r="1.2"/><circle cx="120" cy="120" r="1.2"/><circle cx="160" cy="120" r="1.2"/>
+    <circle cx="200" cy="120" r="1.2"/><circle cx="240" cy="120" r="1.2"/><circle cx="280" cy="120" r="1.2"/><circle cx="320" cy="120" r="1.2"/>
+    <circle cx="360" cy="120" r="1.2"/><circle cx="400" cy="120" r="1.2"/><circle cx="440" cy="120" r="1.2"/><circle cx="480" cy="120" r="1.2"/>
+    <circle cx="520" cy="120" r="1.2"/><circle cx="560" cy="120" r="1.2"/><circle cx="600" cy="120" r="1.2"/><circle cx="640" cy="120" r="1.2"/>
+    <circle cx="680" cy="120" r="1.2"/><circle cx="720" cy="120" r="1.2"/><circle cx="760" cy="120" r="1.2"/>
+    <!-- Row 4 -->
+    <circle cx="40"  cy="160" r="1.2"/><circle cx="80"  cy="160" r="1.2"/><circle cx="120" cy="160" r="1.2"/><circle cx="160" cy="160" r="1.2"/>
+    <circle cx="200" cy="160" r="1.2"/><circle cx="240" cy="160" r="1.2"/><circle cx="280" cy="160" r="1.2"/><circle cx="320" cy="160" r="1.2"/>
+    <circle cx="360" cy="160" r="1.2"/><circle cx="400" cy="160" r="1.2"/><circle cx="440" cy="160" r="1.2"/><circle cx="480" cy="160" r="1.2"/>
+    <circle cx="520" cy="160" r="1.2"/><circle cx="560" cy="160" r="1.2"/><circle cx="600" cy="160" r="1.2"/><circle cx="640" cy="160" r="1.2"/>
+    <circle cx="680" cy="160" r="1.2"/><circle cx="720" cy="160" r="1.2"/><circle cx="760" cy="160" r="1.2"/>
+    <!-- Row 5 -->
+    <circle cx="40"  cy="200" r="1.2"/><circle cx="80"  cy="200" r="1.2"/><circle cx="120" cy="200" r="1.2"/><circle cx="160" cy="200" r="1.2"/>
+    <circle cx="200" cy="200" r="1.2"/><circle cx="240" cy="200" r="1.2"/><circle cx="280" cy="200" r="1.2"/><circle cx="320" cy="200" r="1.2"/>
+    <circle cx="360" cy="200" r="1.2"/><circle cx="400" cy="200" r="1.2"/><circle cx="440" cy="200" r="1.2"/><circle cx="480" cy="200" r="1.2"/>
+    <circle cx="520" cy="200" r="1.2"/><circle cx="560" cy="200" r="1.2"/><circle cx="600" cy="200" r="1.2"/><circle cx="640" cy="200" r="1.2"/>
+    <circle cx="680" cy="200" r="1.2"/><circle cx="720" cy="200" r="1.2"/><circle cx="760" cy="200" r="1.2"/>
+    <!-- Row 6 -->
+    <circle cx="40"  cy="240" r="1.2"/><circle cx="80"  cy="240" r="1.2"/><circle cx="120" cy="240" r="1.2"/><circle cx="160" cy="240" r="1.2"/>
+    <circle cx="200" cy="240" r="1.2"/><circle cx="240" cy="240" r="1.2"/><circle cx="280" cy="240" r="1.2"/><circle cx="320" cy="240" r="1.2"/>
+    <circle cx="360" cy="240" r="1.2"/><circle cx="400" cy="240" r="1.2"/><circle cx="440" cy="240" r="1.2"/><circle cx="480" cy="240" r="1.2"/>
+    <circle cx="520" cy="240" r="1.2"/><circle cx="560" cy="240" r="1.2"/><circle cx="600" cy="240" r="1.2"/><circle cx="640" cy="240" r="1.2"/>
+    <circle cx="680" cy="240" r="1.2"/><circle cx="720" cy="240" r="1.2"/><circle cx="760" cy="240" r="1.2"/>
+    <!-- Row 7 -->
+    <circle cx="40"  cy="280" r="1.2"/><circle cx="80"  cy="280" r="1.2"/><circle cx="120" cy="280" r="1.2"/><circle cx="160" cy="280" r="1.2"/>
+    <circle cx="200" cy="280" r="1.2"/><circle cx="240" cy="280" r="1.2"/><circle cx="280" cy="280" r="1.2"/><circle cx="320" cy="280" r="1.2"/>
+    <circle cx="360" cy="280" r="1.2"/><circle cx="400" cy="280" r="1.2"/><circle cx="440" cy="280" r="1.2"/><circle cx="480" cy="280" r="1.2"/>
+    <circle cx="520" cy="280" r="1.2"/><circle cx="560" cy="280" r="1.2"/><circle cx="600" cy="280" r="1.2"/><circle cx="640" cy="280" r="1.2"/>
+    <circle cx="680" cy="280" r="1.2"/><circle cx="720" cy="280" r="1.2"/><circle cx="760" cy="280" r="1.2"/>
+    <!-- Row 8 -->
+    <circle cx="40"  cy="320" r="1.2"/><circle cx="80"  cy="320" r="1.2"/><circle cx="120" cy="320" r="1.2"/><circle cx="160" cy="320" r="1.2"/>
+    <circle cx="200" cy="320" r="1.2"/><circle cx="240" cy="320" r="1.2"/><circle cx="280" cy="320" r="1.2"/><circle cx="320" cy="320" r="1.2"/>
+    <circle cx="360" cy="320" r="1.2"/><circle cx="400" cy="320" r="1.2"/><circle cx="440" cy="320" r="1.2"/><circle cx="480" cy="320" r="1.2"/>
+    <circle cx="520" cy="320" r="1.2"/><circle cx="560" cy="320" r="1.2"/><circle cx="600" cy="320" r="1.2"/><circle cx="640" cy="320" r="1.2"/>
+    <circle cx="680" cy="320" r="1.2"/><circle cx="720" cy="320" r="1.2"/><circle cx="760" cy="320" r="1.2"/>
+    <!-- Row 9 -->
+    <circle cx="40"  cy="360" r="1.2"/><circle cx="80"  cy="360" r="1.2"/><circle cx="120" cy="360" r="1.2"/><circle cx="160" cy="360" r="1.2"/>
+    <circle cx="200" cy="360" r="1.2"/><circle cx="240" cy="360" r="1.2"/><circle cx="280" cy="360" r="1.2"/><circle cx="320" cy="360" r="1.2"/>
+    <circle cx="360" cy="360" r="1.2"/><circle cx="400" cy="360" r="1.2"/><circle cx="440" cy="360" r="1.2"/><circle cx="480" cy="360" r="1.2"/>
+    <circle cx="520" cy="360" r="1.2"/><circle cx="560" cy="360" r="1.2"/><circle cx="600" cy="360" r="1.2"/><circle cx="640" cy="360" r="1.2"/>
+    <circle cx="680" cy="360" r="1.2"/><circle cx="720" cy="360" r="1.2"/><circle cx="760" cy="360" r="1.2"/>
+    <!-- Row 10 -->
+    <circle cx="40"  cy="400" r="1.2"/><circle cx="80"  cy="400" r="1.2"/><circle cx="120" cy="400" r="1.2"/><circle cx="160" cy="400" r="1.2"/>
+    <circle cx="200" cy="400" r="1.2"/><circle cx="240" cy="400" r="1.2"/><circle cx="280" cy="400" r="1.2"/><circle cx="320" cy="400" r="1.2"/>
+    <circle cx="360" cy="400" r="1.2"/><circle cx="400" cy="400" r="1.2"/><circle cx="440" cy="400" r="1.2"/><circle cx="480" cy="400" r="1.2"/>
+    <circle cx="520" cy="400" r="1.2"/><circle cx="560" cy="400" r="1.2"/><circle cx="600" cy="400" r="1.2"/><circle cx="640" cy="400" r="1.2"/>
+    <circle cx="680" cy="400" r="1.2"/><circle cx="720" cy="400" r="1.2"/><circle cx="760" cy="400" r="1.2"/>
+    <!-- Row 11 -->
+    <circle cx="40"  cy="440" r="1.2"/><circle cx="80"  cy="440" r="1.2"/><circle cx="120" cy="440" r="1.2"/><circle cx="160" cy="440" r="1.2"/>
+    <circle cx="200" cy="440" r="1.2"/><circle cx="240" cy="440" r="1.2"/><circle cx="280" cy="440" r="1.2"/><circle cx="320" cy="440" r="1.2"/>
+    <circle cx="360" cy="440" r="1.2"/><circle cx="400" cy="440" r="1.2"/><circle cx="440" cy="440" r="1.2"/><circle cx="480" cy="440" r="1.2"/>
+    <circle cx="520" cy="440" r="1.2"/><circle cx="560" cy="440" r="1.2"/><circle cx="600" cy="440" r="1.2"/><circle cx="640" cy="440" r="1.2"/>
+    <circle cx="680" cy="440" r="1.2"/><circle cx="720" cy="440" r="1.2"/><circle cx="760" cy="440" r="1.2"/>
+  </g>
+
+  <!-- ===================== PAGE TITLES ===================== -->
+  <text x="400" y="38" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="20" font-weight="700" fill="white" letter-spacing="0.5">
+    Digital Work Instructions
+  </text>
+  <text x="400" y="56" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="11" fill="#8b5cf6" letter-spacing="3" font-weight="600">
+    PAPERLESS · CONNECTED · TRACEABLE
+  </text>
+
+  <!-- ===================== TABLET HALO GLOW ===================== -->
+  <ellipse cx="400" cy="270" rx="200" ry="140" fill="url(#tabletHalo)"/>
+
+  <!-- ===================== PAPER ICON (left, rotated) ===================== -->
+  <!-- Paper sheet – slightly rotated, positioned left of centre -->
+  <g transform="translate(148, 225) rotate(-12)">
+    <!-- Paper body -->
+    <rect x="-52" y="-70" width="104" height="140" rx="5"
+          fill="url(#paperGrad)" stroke="#334155" stroke-width="1.5"
+          filter="url(#softShadow)" opacity="0.92"/>
+    <!-- Folded top-right corner -->
+    <polygon points="28,-70 52,-46 52,-70" fill="#0f172a" opacity="0.7"/>
+    <line x1="28" y1="-70" x2="52" y2="-46" stroke="#475569" stroke-width="1"/>
+    <!-- Ruled lines on paper -->
+    <g stroke="#334155" stroke-width="1.2" opacity="0.8">
+      <line x1="-36" y1="-45" x2="20"  y2="-45"/>
+      <line x1="-36" y1="-30" x2="36"  y2="-30"/>
+      <line x1="-36" y1="-15" x2="36"  y2="-15"/>
+      <line x1="-36" y1="0"   x2="36"  y2="0"/>
+      <line x1="-36" y1="15"  x2="36"  y2="15"/>
+      <line x1="-36" y1="30"  x2="30"  y2="30"/>
+      <line x1="-36" y1="45"  x2="22"  y2="45"/>
+    </g>
+    <!-- Small checkbox squares (unfilled, old style) -->
+    <g fill="none" stroke="#475569" stroke-width="1.2">
+      <rect x="-36" y="-52" width="8" height="8" rx="1"/>
+      <rect x="-36" y="-37" width="8" height="8" rx="1"/>
+      <rect x="-36" y="-22" width="8" height="8" rx="1"/>
+      <rect x="-36" y="-7"  width="8" height="8" rx="1"/>
+    </g>
+
+    <!-- Red X overlay – "deprecated / cancelled" -->
+    <g stroke="#ef4444" stroke-width="4" stroke-linecap="round" opacity="0.9">
+      <line x1="-38" y1="-62" x2="38" y2="62"/>
+      <line x1="38"  y1="-62" x2="-38" y2="62"/>
+    </g>
+    <!-- Label below -->
+    <text x="0" y="88" text-anchor="middle"
+          font-family="system-ui,-apple-system,sans-serif"
+          font-size="10" fill="#ef4444" font-weight="600" letter-spacing="1">
+      PAPER TRAVELLER
+    </text>
+  </g>
+
+  <!-- ===================== ARROW (right of paper, pointing to tablet) ===================== -->
+  <!-- Arrow shaft + head, centered between paper (~210) and tablet left edge (~248) -->
+  <g opacity="0.9">
+    <!-- Shaft -->
+    <rect x="222" y="267" width="60" height="6" rx="3" fill="url(#arrowGrad)"/>
+    <!-- Arrowhead -->
+    <polygon points="282,258 298,270 282,282" fill="#8b5cf6"/>
+  </g>
+  <!-- Small "vs" label above arrow -->
+  <text x="252" y="257" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="9" fill="#64748b" font-weight="500" letter-spacing="1">
+    REPLACE WITH
+  </text>
+
+  <!-- ===================== TABLET DEVICE ===================== -->
+  <!-- Tablet outer body -->
+  <rect x="298" y="115" width="304" height="270" rx="18"
+        fill="url(#tabletGrad)" stroke="#6366f1" stroke-width="2" opacity="0.97"/>
+  <!-- Home bar / bottom indicator -->
+  <rect x="375" y="368" width="150" height="5" rx="3" fill="#334155"/>
+  <!-- Front camera dot -->
+  <circle cx="450" cy="129" r="4" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+
+  <!-- Tablet screen bezel -->
+  <rect x="312" y="142" width="276" height="218" rx="8" fill="url(#screenGrad)" stroke="#1e3a5f" stroke-width="1"/>
+
+  <!-- ===================== SCREEN CONTENT ===================== -->
+
+  <!-- Screen header bar: Work Order -->
+  <rect x="312" y="142" width="276" height="32" rx="8" fill="url(#headerGrad)"/>
+  <!-- Round the bottom corners of header by overlapping -->
+  <rect x="312" y="160" width="276" height="14" fill="#3730a3" opacity="0.7"/>
+  <!-- Work order icon (small clipboard) -->
+  <rect x="324" y="150" width="14" height="16" rx="2" fill="#a78bfa" opacity="0.7"/>
+  <rect x="328" y="148" width="6" height="4" rx="1" fill="#c4b5fd"/>
+  <!-- Header text -->
+  <text x="346" y="162" font-family="system-ui,-apple-system,sans-serif"
+        font-size="11" font-weight="700" fill="white" letter-spacing="0.3">
+    Work Order #WO-4821
+  </text>
+  <!-- Status badge -->
+  <rect x="536" y="151" width="44" height="14" rx="7" fill="#22c55e" opacity="0.2"/>
+  <text x="558" y="161" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="8" font-weight="600" fill="#22c55e" letter-spacing="0.5">
+    IN PROG
+  </text>
+
+  <!-- Divider under header -->
+  <line x1="312" y1="174" x2="588" y2="174" stroke="#1e3a5f" stroke-width="1"/>
+
+  <!-- ===================== CHECKLIST ROWS ===================== -->
+
+  <!-- Row 1: Torque bolt A — CHECKED (green) -->
+  <rect x="312" y="175" width="276" height="38" fill="#0d1526"/>
+  <!-- Checkbox bg -->
+  <rect x="324" y="183" width="20" height="20" rx="5" fill="#15803d" opacity="0.25"/>
+  <!-- Checkbox border -->
+  <rect x="324" y="183" width="20" height="20" rx="5" fill="none" stroke="#22c55e" stroke-width="1.5"/>
+  <!-- Green checkmark tick -->
+  <polyline points="328,193 332,198 340,188" fill="none" stroke="#22c55e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Row label -->
+  <text x="354" y="196" font-family="system-ui,-apple-system,sans-serif"
+        font-size="11" fill="#e2e8f0" font-weight="500">Torque bolt A</text>
+  <!-- Completed timestamp -->
+  <text x="576" y="196" text-anchor="end" font-family="system-ui,-apple-system,sans-serif"
+        font-size="9" fill="#22c55e" opacity="0.8">09:14</text>
+
+  <!-- Row separator -->
+  <line x1="320" y1="213" x2="584" y2="213" stroke="#1e2d4a" stroke-width="1"/>
+
+  <!-- Row 2: QC visual check — CHECKED (green) -->
+  <rect x="312" y="213" width="276" height="38" fill="#0d1526"/>
+  <rect x="324" y="221" width="20" height="20" rx="5" fill="#15803d" opacity="0.25"/>
+  <rect x="324" y="221" width="20" height="20" rx="5" fill="none" stroke="#22c55e" stroke-width="1.5"/>
+  <polyline points="328,231 332,236 340,226" fill="none" stroke="#22c55e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="354" y="234" font-family="system-ui,-apple-system,sans-serif"
+        font-size="11" fill="#e2e8f0" font-weight="500">QC visual check</text>
+  <text x="576" y="234" text-anchor="end" font-family="system-ui,-apple-system,sans-serif"
+        font-size="9" fill="#22c55e" opacity="0.8">09:22</text>
+
+  <!-- Row separator -->
+  <line x1="320" y1="251" x2="584" y2="251" stroke="#1e2d4a" stroke-width="1"/>
+
+  <!-- Row 3: Scan barcode — CHECKED (green) -->
+  <rect x="312" y="251" width="276" height="38" fill="#0d1526"/>
+  <rect x="324" y="259" width="20" height="20" rx="5" fill="#15803d" opacity="0.25"/>
+  <rect x="324" y="259" width="20" height="20" rx="5" fill="none" stroke="#22c55e" stroke-width="1.5"/>
+  <polyline points="328,269 332,274 340,264" fill="none" stroke="#22c55e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="354" y="272" font-family="system-ui,-apple-system,sans-serif"
+        font-size="11" fill="#e2e8f0" font-weight="500">Scan barcode</text>
+  <text x="576" y="272" text-anchor="end" font-family="system-ui,-apple-system,sans-serif"
+        font-size="9" fill="#22c55e" opacity="0.8">09:31</text>
+
+  <!-- Row separator -->
+  <line x1="320" y1="289" x2="584" y2="289" stroke="#1e2d4a" stroke-width="1"/>
+
+  <!-- Row 4: Sign-off — IN PROGRESS (blue pulsing circle) -->
+  <rect x="312" y="289" width="276" height="38" fill="#101929"/>
+  <!-- Active row highlight -->
+  <rect x="312" y="289" width="276" height="38" fill="#6366f1" opacity="0.06"/>
+  <!-- In-progress spinner/circle icon -->
+  <circle cx="334" cy="308" r="10" fill="#1e3a5f" stroke="#6366f1" stroke-width="1.5"/>
+  <!-- Partial arc to indicate in-progress -->
+  <path d="M334,298 A10,10 0 1,1 324,308" fill="none" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Dot at head of arc -->
+  <circle cx="324" cy="308" r="2.5" fill="#6366f1"/>
+  <text x="354" y="311" font-family="system-ui,-apple-system,sans-serif"
+        font-size="11" fill="#c7d2fe" font-weight="600">Sign-off</text>
+  <!-- In-progress badge -->
+  <rect x="504" y="300" width="68" height="14" rx="7" fill="#6366f1" opacity="0.18"/>
+  <text x="538" y="310" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="8" font-weight="600" fill="#818cf8" letter-spacing="0.5">
+    IN PROGRESS
+  </text>
+
+  <!-- Row separator -->
+  <line x1="320" y1="327" x2="584" y2="327" stroke="#1e2d4a" stroke-width="1"/>
+
+  <!-- ===================== PROGRESS BAR SECTION ===================== -->
+  <rect x="312" y="327" width="276" height="33" fill="#0a1220" rx="0"/>
+  <!-- Round bottom corners to match screen bezel -->
+  <rect x="312" y="343" width="276" height="17" rx="0" fill="#0a1220"/>
+  <!-- Progress bar track -->
+  <rect x="324" y="336" width="244" height="9" rx="5" fill="#1e2d4a"/>
+  <!-- Progress bar fill (75%) -->
+  <rect x="324" y="336" width="183" height="9" rx="5" fill="url(#progressGrad)"/>
+  <!-- Progress label -->
+  <text x="324" y="352" font-family="system-ui,-apple-system,sans-serif"
+        font-size="8.5" fill="#64748b" font-weight="500">
+    Progress
+  </text>
+  <text x="568" y="352" text-anchor="end" font-family="system-ui,-apple-system,sans-serif"
+        font-size="8.5" fill="#8b5cf6" font-weight="700">
+    75%
+  </text>
+
+  <!-- ===================== RIGHT SIDE ACCENT ICONS ===================== -->
+  <!-- Connected device icon – top right area -->
+  <g transform="translate(648, 200)" opacity="0.85">
+    <!-- Monitor/HMI outline -->
+    <rect x="-30" y="-24" width="60" height="44" rx="6"
+          fill="#0f172a" stroke="#6366f1" stroke-width="1.5"/>
+    <rect x="-22" y="-16" width="44" height="28" rx="3"
+          fill="#0d1119" stroke="#1e2d4a" stroke-width="1"/>
+    <!-- Screen graph squiggle -->
+    <polyline points="-18,4 -10,-4 -2,2 6,-8 14,0 20,-4"
+              fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- Stand -->
+    <rect x="-5" y="20" width="10" height="6" rx="1" fill="#334155"/>
+    <rect x="-14" y="26" width="28" height="3" rx="1.5" fill="#334155"/>
+    <!-- Label -->
+    <text x="0" y="44" text-anchor="middle"
+          font-family="system-ui,-apple-system,sans-serif"
+          font-size="8" fill="#64748b" font-weight="500" letter-spacing="0.5">
+      MES / ERP
+    </text>
+  </g>
+
+  <!-- WiFi / connectivity signal icon -->
+  <g transform="translate(648, 310)" opacity="0.75">
+    <!-- Wifi arcs -->
+    <path d="M-22,0 A22,22 0 0,1 22,0" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+    <path d="M-14,0 A14,14 0 0,1 14,0" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+    <path d="M-7,0 A7,7 0 0,1 7,0"   fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+    <circle cx="0" cy="0" r="3" fill="#8b5cf6"/>
+    <text x="0" y="20" text-anchor="middle"
+          font-family="system-ui,-apple-system,sans-serif"
+          font-size="8" fill="#64748b" font-weight="500" letter-spacing="0.5">
+      CONNECTED
+    </text>
+  </g>
+
+  <!-- Subtle vertical connector line between icons -->
+  <line x1="648" y1="246" x2="648" y2="286" stroke="#6366f1" stroke-width="1" stroke-dasharray="3,3" opacity="0.3"/>
+
+  <!-- ===================== BOTTOM TAGLINE / FOOTER ===================== -->
+  <text x="400" y="428" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="10" fill="#475569" letter-spacing="1" font-weight="400">
+    Replace paper travellers with real-time digital guidance — no misprints, no lost forms.
+  </text>
+</svg>
