@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, Factory } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -124,6 +125,10 @@ function LogoAnimation({ scrolled }: { scrolled: boolean }) {
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
+  const pathname = usePathname();
+  // Only the home page has a full-bleed dark hero behind the navbar
+  const hasDarkHero = pathname === "/";
+  const useDarkText = !hasDarkHero || scrolled;
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
@@ -134,7 +139,7 @@ export function Navbar() {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
+        useDarkText
           ? "bg-white/95 backdrop-blur-sm shadow-sm border-b border-slate-200"
           : "bg-transparent"
       }`}
@@ -142,7 +147,7 @@ export function Navbar() {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Animated Logo */}
-          <LogoAnimation scrolled={scrolled} />
+          <LogoAnimation scrolled={useDarkText} />
 
           {/* Desktop nav */}
           <div className="hidden md:flex items-center gap-1">
@@ -151,7 +156,7 @@ export function Navbar() {
                 key={link.href}
                 href={link.href}
                 className={`px-3 py-2 text-sm font-medium rounded-md transition-colors ${
-                  scrolled
+                  useDarkText
                     ? "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
                     : "text-slate-200 hover:text-white hover:bg-white/10"
                 }`}
@@ -174,7 +179,7 @@ export function Navbar() {
               <Button
                 variant="ghost"
                 size="icon"
-                className={scrolled ? "text-slate-900" : "text-white"}
+                className={useDarkText ? "text-slate-900" : "text-white"}
               >
                 <Menu className="h-5 w-5" />
               </Button>

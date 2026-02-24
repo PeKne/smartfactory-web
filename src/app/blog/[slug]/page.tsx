@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { getAllPostSlugs, getPost } from "@/lib/mdx";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { CalendarDays, User, ArrowLeft } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 
@@ -69,6 +70,17 @@ export default async function BlogPostPage({
           </div>
         </div>
       </section>
+
+      {/* Cover image */}
+      <div className="relative aspect-video max-h-96 overflow-hidden bg-slate-800">
+        <Image
+          src={post.coverImage}
+          alt={post.title}
+          fill
+          className="object-cover"
+          priority
+        />
+      </div>
 
       {/* Content */}
       <section className="py-16 bg-white">

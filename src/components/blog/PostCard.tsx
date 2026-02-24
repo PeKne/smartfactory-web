@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { CalendarDays, User } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
@@ -11,12 +12,16 @@ interface PostCardProps {
 export function PostCard({ post }: PostCardProps) {
   return (
     <Card className="group overflow-hidden border-slate-200 hover:shadow-md hover:-translate-y-1 transition-all duration-200">
-      {/* Cover image placeholder */}
-      <div className="aspect-video bg-gradient-to-br from-slate-800 to-blue-900 relative overflow-hidden">
-        <div className="absolute inset-0 flex items-center justify-center opacity-20 text-6xl font-bold text-white">
-          SF
-        </div>
-        <div className="absolute top-3 left-3">
+      {/* Cover image */}
+      <div className="aspect-video relative overflow-hidden bg-slate-800">
+        <Image
+          src={post.coverImage}
+          alt={post.title}
+          fill
+          className="object-cover"
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+        />
+        <div className="absolute top-3 left-3 z-10">
           <Badge className="bg-blue-500 hover:bg-blue-600 text-white text-xs">
             {post.category}
           </Badge>
