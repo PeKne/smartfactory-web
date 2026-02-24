@@ -72,14 +72,18 @@ export default async function BlogPostPage({
       </section>
 
       {/* Cover image */}
-      <div className="relative aspect-video max-h-96 overflow-hidden bg-slate-800">
-        <Image
-          src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${post.coverImage}`}
-          alt={post.title}
-          fill
-          className="object-cover"
-          priority
-        />
+      <div className="bg-slate-100 py-8">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative aspect-video overflow-hidden rounded-xl bg-slate-800">
+            <Image
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${post.coverImage}`}
+              alt={post.title}
+              fill
+              className="object-cover"
+              priority
+            />
+          </div>
+        </div>
       </div>
 
       {/* Content */}
