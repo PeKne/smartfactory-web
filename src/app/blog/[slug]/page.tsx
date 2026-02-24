@@ -74,7 +74,7 @@ export default async function BlogPostPage({
       {/* Cover image */}
       <div className="relative aspect-video max-h-96 overflow-hidden bg-slate-800">
         <Image
-          src={post.coverImage}
+          src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${post.coverImage}`}
           alt={post.title}
           fill
           className="object-cover"

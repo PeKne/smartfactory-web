@@ -15,7 +15,7 @@ export function PostCard({ post }: PostCardProps) {
       {/* Cover image */}
       <div className="aspect-video relative overflow-hidden bg-slate-800">
         <Image
-          src={post.coverImage}
+          src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${post.coverImage}`}
           alt={post.title}
           fill
           className="object-cover"
